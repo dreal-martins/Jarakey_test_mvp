@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --green: #3b8a39;
+    --green-light: #4da84b;
+    --green-dim: #2d6b2b;
+    --navy: #071629;
+    --navy-mid: #141f31;
+    --navy-card: #1a2740;
+    --navy-border: #243450;
+    --text-primary: #f0f4ff;
+    --text-muted: #8da0bc;
+    --text-faint: #566880;
+  }
+}
